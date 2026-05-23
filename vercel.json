@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev -- --webpack",
+  "framework": "nextjs",
+  "regions": ["nrt1"]
+}
